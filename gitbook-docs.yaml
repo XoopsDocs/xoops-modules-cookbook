@@ -1,0 +1,13 @@
+# yaml-language-server: $schema=https://api.gitbook.com/gitbook-docs.yaml
+$schema: https://api.gitbook.com/gitbook-docs.yaml
+version: 1
+site:
+  title: XOOPS 2.5.x Module Developer Cookbook
+  structure:
+    - type: space
+      key: space-xoops-modules-cookbook
+      title: XOOPS 2.5.x Module Developer Cookbook
+      path: xoops-modules-cookbook
+      default: true
+      content:
+        directory: ./
